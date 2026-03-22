@@ -1,0 +1,438 @@
+
+france-styles.css
+/* ========== FRANCE 杂志风格 ========== */
+body {
+    background: #f9f9f9;
+}
+
+/* Header */
+.france-header {
+    background: #2c3e50;
+    padding: 1rem 2rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.logo img {
+    height: 40px;
+    width: auto;
+}
+.logo span {
+    color: #ecf0f1;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+.main-nav ul {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+.main-nav a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-weight: 500;
+}
+.main-nav a:hover {
+    color: #f1c40f;
+}
+.mobile-menu-toggle {
+    display: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Hero */
+.france-hero {
+    height: 100vh;               /* 原有 — 全螢幕高度 */
+    background-size: cover;      /* 修改 — 原本是 background 簡寫，現拆開，讓動畫可以控制圖片 */
+    background-position: center; /* 修改 — 同上，確保圖片置中顯示 */
+    background-repeat: no-repeat;/* 新加 — 防止圖片重複平鋪 */
+    display: flex;               /* 原有 — flex 排版 */
+    align-items: center;         /* 原有 — 垂直置中內容 */
+    justify-content: center;     /* 原有 — 水平置中內容 */
+    text-align: center;          /* 原有 — 文字置中 */
+    color: white;                /* 原有 — 文字白色 */
+    margin-top: 70px;            /* 原有 — 避免被固定 header 遮擋 */
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+.hero-content .btn {
+    background: #f1c40f;
+    color: #2c3e50;
+    padding: 0.8rem 2rem;
+    border-radius: 2rem;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 1rem;
+}
+
+/* ===== 主內容區域：全寬 95% ===== */
+.france-content-wrapper {
+    max-width: 95%;
+    margin: 3rem auto;
+    padding: 0 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* 第一行：Culture（左） + About France（右） */
+.france-row-top {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+/* 第二行：Practical Info（左） + Video（右） */
+.france-row-bottom {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+/* 卡片共用樣式 */
+.france-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+.france-card h3 {
+    border-left: 4px solid #f1c40f;
+    padding-left: 1rem;
+    margin-bottom: 1.5rem;
+    font-size: 1.3rem;
+    color: #2c3e50;
+}
+.practical-list {
+    list-style: none;
+    padding: 0;
+}
+.practical-list li {
+    margin-bottom: 0.8rem;
+    padding: 0.5rem;
+    background: #f8f8f8;
+    border-radius: 0.4rem;
+}
+.practical-list li span {
+    font-weight: bold;
+}
+.video-container iframe {
+    width: 100%;
+    border-radius: 0.5rem;
+}
+
+/* About */
+.france-about {
+    background: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+.france-about h2 {
+    font-size: 1.6rem;
+    color: #2c3e50;
+    border-left: 4px solid #f1c40f;
+    padding-left: 1rem;
+    margin-bottom: 1.5rem;
+}
+.france-about .about-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.france-about img {
+    width: 100%;
+    border-radius: 0.5rem;
+    object-fit: cover;
+    max-height: 260px;
+}
+.france-about p {
+    color: #555;
+    line-height: 1.7;
+}
+
+/* Culture */
+.france-culture {
+    background: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+.france-culture h2 {
+    font-size: 1.6rem;
+    color: #2c3e50;
+    border-left: 4px solid #f1c40f;
+    padding-left: 1rem;
+    margin-bottom: 1rem;
+}
+.culture-main-img {
+    width: 100%;
+    border-radius: 0.5rem;
+    object-fit: cover;
+    max-height: 200px;
+    margin-bottom: 1rem;
+}
+.culture-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+.culture-card {
+    background: #f8f8f8;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    border-left: 3px solid #f1c40f;
+}
+.culture-card h3 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+.culture-card p {
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* Attractions */
+.france-attractions {
+    background: #fff;
+    padding: 4rem 2rem;
+}
+.attractions-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.attraction-card {
+    text-align: center;
+    background: white;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+.attraction-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+.attraction-card .attraction-img {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 16 / 9;
+}
+.attraction-card .attraction-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+.attraction-card:hover .attraction-img img {
+    transform: scale(1.05);
+}
+.attraction-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+.attraction-card:hover img {
+    transform: scale(1.05);
+}
+.attraction-card h3 {
+    margin: 1rem 0 0.5rem;
+}
+
+/* CTA */
+.france-cta {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 4rem 2rem;
+}
+.france-cta .btn {
+    background: #f1c40f;
+    color: #2c3e50;
+    padding: 0.8rem 2rem;
+    border-radius: 2rem;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 1rem;
+}
+
+/* Footer */
+.france-footer {
+    background: #1e2a36;
+    color: #ecf0f1;
+    padding: 3rem 2rem 1rem;
+}
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+.footer-logo img {
+    height: 40px;
+    width: auto;
+}
+.footer-logo span {
+    display: block;
+    margin-top: 0.5rem;
+    font-weight: bold;
+}
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+.footer-links a {
+    color: #ecf0f1;
+    text-decoration: none;
+}
+.footer-links a:hover {
+    color: #f1c40f;
+}
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    margin-top: 2rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+@media (max-width: 992px) {
+    .france-layout {
+        grid-template-columns: 1fr;
+    }
+    .attractions-grid {
+        grid-template-columns: 1fr;
+    }
+    .france-about .about-content {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 768px) {
+    .main-nav {
+        display: none;
+    }
+    .mobile-menu-toggle {
+        display: block;
+    }
+    .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+/* ========== Mobile Menu List ========== */
+.mobile-menu-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    position: fixed;
+    top: 62px;
+    right: 0;
+    width: 60%;
+    max-width: 280px;
+    background: rgba(44, 62, 80, 0.97);
+    backdrop-filter: blur(6px);
+    box-shadow: -3px 0 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 2rem;
+    gap: 0.5rem;
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+    z-index: 999;
+    height: calc(100vh - 62px);
+}
+
+.mobile-menu-list.active {
+    transform: translateX(0);
+}
+
+.mobile-menu-list li a {
+    display: block;
+    width: 180px;
+    text-align: center;
+    padding: 0.75rem 1.2rem;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #ecf0f1;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 0.8rem;
+    text-decoration: none;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+    transition: background 0.2s, color 0.2s;
+}
+
+.mobile-menu-list li a:hover {
+    background: #f1c40f;
+    color: #2c3e50;
+}
+
+#france-hero {
+    animation: changeBgFrance 32s infinite;
+    /* background-image: linear-gradient(135deg, rgba(0, 140, 69, 0.7), rgba(205, 33, 42, 0.7)), 
+                      url("../assets/france-hero1.jpg"); */
+       background-image: url("../assets/france-hero1.jpg");
+}
+
+/* @keyframes changeBgFrance {
+    0%, 25% { 
+        background-image: linear-gradient(135deg, rgba(0, 140, 69, 0.7), rgba(205, 33, 42, 0.7)), 
+                          url("../assets/france-hero1.jpg");
+    }
+    26%, 50% { 
+        background-image: linear-gradient(135deg, rgba(0, 140, 69, 0.7), rgba(205, 33, 42, 0.7)), 
+                          url("../assets/france-hero2.jpg");
+    }
+    51%, 75% { 
+        background-image: linear-gradient(135deg, rgba(0, 140, 69, 0.7), rgba(205, 33, 42, 0.7)), 
+                          url("../assets/france-hero3.jpg");
+    }
+    76%, 100% { 
+        background-image: linear-gradient(135deg, rgba(0, 140, 69, 0.7), rgba(205, 33, 42, 0.7)), 
+                          url("../assets/france-hero4.jpg");
+    } */
+
+@keyframes changeBgFrance {
+    0%, 25% { 
+        background-image: url("../assets/france-hero1.jpg");
+    }
+    26%, 50% { 
+        background-image: url("../assets/france-hero2.jpg");
+    }
+    51%, 75% { 
+        background-image: url("../assets/france-hero3.jpg");
+    }
+    76%, 100% { 
+        background-image: url("../assets/france-hero4.jpg");
+    }
+}

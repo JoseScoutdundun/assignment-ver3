@@ -1,0 +1,330 @@
+/* Header */
+.japan-header {
+    background: #fff;
+    padding: 1rem 2rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.logo img {
+    height: 40px;
+    width: auto;
+}
+.logo span {
+    color: #333;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+.main-nav ul {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+.main-nav a {
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+}
+.main-nav a:hover {
+    color: #b33b2c;
+}
+.mobile-menu-toggle {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Hero – 类控制布局，ID 控制动画（已移至末尾） */
+.japan-hero {
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    margin-top: 70px;
+}
+.hero-content h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+.hero-content .btn {
+    background: #fff;
+    color: #333;
+    padding: 0.8rem 2rem;
+    border-radius: 2rem;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 1rem;
+}
+
+/* Grid Cards */
+.japan-grid {
+    /* max-width: 1200px; */
+    max-width: 95%;      /* ← 由固定 1200px 改為相對 95%   */
+    margin: 4rem auto;
+    /* padding: 0 2rem; */
+    padding: 0 1rem;     /* ← 由 2rem 減少至 1rem */
+    display: grid;
+    /* grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem; 
+}
+.japan-grid .practical-card {
+    grid-column: span 1;
+}
+
+.japan-grid .video-card {
+    grid-column: span 2;
+}
+
+.card {
+    background: #fff;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+    transition: all 0.3s;
+}
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+.card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #b33b2c;
+    border-left: 3px solid #b33b2c;
+    padding-left: 0.8rem;
+}
+.about-card img {
+    width: 100%;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+}
+.attraction-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+.attraction {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    align-items: center;
+}
+.attraction img {
+    width: 140px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+.attraction:hover img {
+    transform: scale(1.05);
+}
+.attraction-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+.attraction h3 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+.attraction p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #666;
+}
+.culture-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+.culture-list div {
+    background: #f8f8f8;
+    padding: 0.8rem;
+    border-radius: 0.5rem;
+}
+.practical-list {
+    list-style: none;
+    padding: 0;
+}
+.practical-list li {
+    margin-bottom: 0.8rem;
+    padding: 0.5rem;
+    background: #f8f8f8;
+    border-radius: 0.5rem;
+}
+.video-wrapper iframe {
+    width: 100%;
+    border-radius: 0.5rem;
+}
+
+/* CTA */
+.japan-cta {
+    background: #fff;
+    text-align: center;
+    padding: 4rem 2rem;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+.japan-cta .btn {
+    background: #b33b2c;
+    color: white;
+    padding: 0.8rem 2rem;
+    border-radius: 2rem;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 1rem;
+}
+.japan-cta .btn:hover {
+    background: #8e2a1e;
+}
+
+/* Footer */
+.japan-footer {
+    background: #fff;
+    color: #333;
+    padding: 3rem 2rem 1rem;
+}
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+.footer-logo img {
+    height: 40px;
+    width: auto;
+}
+.footer-logo span {
+    display: block;
+    margin-top: 0.5rem;
+}
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+.footer-links a {
+    color: #666;
+    text-decoration: none;
+}
+.footer-links a:hover {
+    color: #b33b2c;
+}
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    margin-top: 2rem;
+    border-top: 1px solid #eee;
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+    .main-nav {
+        display: none;
+    }
+    .mobile-menu-toggle {
+        display: block;
+    }
+    .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .culture-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========== Mobile Menu List ========== */
+.mobile-menu-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    position: fixed;
+    top: 62px;
+    right: 0;
+    width: 60%;
+    max-width: 280px;
+    background: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(6px);
+    box-shadow: -3px 0 15px rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 2rem;
+    gap: 0.5rem;
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+    z-index: 999;
+    height: calc(100vh - 62px);
+}
+
+.mobile-menu-list.active {
+    transform: translateX(0);
+}
+
+.mobile-menu-list li a {
+    display: block;
+    width: 180px;
+    text-align: center;
+    padding: 0.75rem 1.2rem;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #333;
+    background: #f5f5f5;
+    border-radius: 0.8rem;
+    text-decoration: none;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    transition: background 0.2s, color 0.2s;
+}
+
+.mobile-menu-list li a:hover {
+    background: #b33b2c;
+    color: #fff;
+}
+
+/* ========== 日本 Hero 轮播动画（移至末尾，确保优先级） ========== */
+#japan-hero {
+    /* 背景拆分，动画只控制背景图片 */
+    background-image: linear-gradient(135deg, rgba(0,0,0,0.3), rgba(0,0,0,0.5)), url("../assets/japan-hero1.jpg");
+    /* 启用轮播动画，周期 32 秒 */
+    animation: changeBgJapan 32s infinite;
+}
+
+@keyframes changeBgJapan {
+    0%, 25% {
+        background-image: linear-gradient(135deg, rgba(0,0,0,0.3), rgba(0,0,0,0.5)), url("../assets/japan-hero1.jpg");
+    }
+    26%, 50% {
+        background-image: linear-gradient(135deg, rgba(0,0,0,0.3), rgba(0,0,0,0.5)), url("../assets/japan-hero2.avif");
+    }
+    51%, 75% {
+        background-image: linear-gradient(135deg, rgba(0,0,0,0.3), rgba(0,0,0,0.5)), url("../assets/japan-hero3.jpg");
+    }
+    76%, 100% {
+        background-image: linear-gradient(135deg, rgba(0,0,0,0.3), rgba(0,0,0,0.5)), url("../assets/japan-hero4.webp");
+    }
+}
